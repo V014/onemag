@@ -3,89 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>one mag</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/button.css" />
-    <link rel="stylesheet" href="css/magnify.min.css" />
-    <link rel="stylesheet" href="css/all.min.css"> 
+    <meta name="description" content="OneMag is an independent magazine exploring the ideas shaping our world.">
+    <title>OneMag — A little more perspective</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/magnify.min.css">
 </head>
-<body id="body">
-    <!-- Navigation list -->
-    <nav>
-        <div class="nav">
-            <ul>
-                <li><a href="index.html" class="active-nav">Home</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <!-- <li><a href="content.html">Content</a></li> -->
-                <li><a href="about.html">About</a></li>
-            </ul>
-        </div>
-        <div class="dropdown">
-            <div class="hamburger-btn"></div>
-            <div class="dropdown-content">
-                <a>Menu</a>
-                <a href="index.html" class="active-menu">Home</a>
-                <a href="blog.html">Blog</a>
-                <!-- <a href="content.html">Content</a> -->
-                <a href="about.html">About</a>
-              </div>
-        </div>
-    </nav>
-    <!-- heading section -->
-    <div class="heading">
-        <h1>OneMag</h1>
-        <p><b><span id="time"></span></b>, welcome back!</p>
-    </div>
-    <!-- content section -->
-    <div class="content">
-        <!-- business 2022 -->
-        <div class="issues">
-        <img src="img/read-ecology-2024/ecology-2024_cover.jpg" alt="One Magazine ecology 2024 cover page" class="cover-image zoom" data-magnify-src="img/read-ecology-2024/ecology-2024_cover.jpg"/>
-        <p>The recent issue is about ecology in <b>2024</b>.</p>
-            <a href="read/read-ecology-2024.html"><button class="button-50" role="button">Read</button></a>
-            <a href="downloads/onemag-business-2022.pdf"><button class="button-50" role="button">Download</button></a>
-        </div>
-        <!-- ecology 2024 -->
-        <div class="issues">
-        <img src="img/read-business-2022/business-2022_cover.jpg" alt="One Magazine Business 2022 cover page" class="cover-image zoom" data-magnify-src="img/read-business-2022/business-2022_cover.jpg"/>
-        <p>This issue is about business affairs in <b>2022</b></p>
-            <a href="read/read-business-2022.html"><button class="button-50" role="button">Read</button></a>
-            <a href="downloads/onemag-ecology-2024.pdf"><button class="button-50" role="button">Download</button></a>
-        </div>
-        <div class="issues">
-            <img src="img/read-entertainment-2025/Entertainment-2025_cover.jpg" alt="One Magazine entertainment 2025 cover page" class="cover-image zoom" data-magnify-src="img/read-entertainment-2025/Entertainment-2025_cover.jpg"/>
-            <p>This issue is about entertainment in <b>2025</b></p>
-            <a href="read/read-entertainment-2025.html"><button class="button-50" role="button">Read</button></a>
-            <a href="downloads/onemag-entertainment-2025.pdf"><button class="button-50" role="button">Download</button></a>
-        </div>
-        <div class="issues">
-            <img src="img/read-technology-2026/technology-2026_cover.jpg" alt="One Magazine technology 2026 cover page" class="cover-image zoom" data-magnify-src="img/read-technology-2026/technology-2026_cover.jpg"/>
-            <p>This issue is about technology in <b>2026</b></p>
-            <p id="coming-soon"></p>
-                <a href="" onclick="alert('Wait for the release!')"><button class="button-50" role="button">Wait</button></a>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="index.html" aria-label="OneMag home">one<span>mag</span><i>.</i></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Issues</a>
+            <a href="blog.html">Journal</a>
+            <a href="about.html">About</a>
+        </nav>
+        <a class="header-link" href="#issues">Explore the issues <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> AN INDEPENDENT MAGAZINE <span class="eyebrow-divider">/</span> MADE FOR CURIOUS MINDS</p>
+                <h1>A little more<br><em>perspective.</em></h1>
+                <p class="hero-description">A quiet place for big ideas. Explore stories on culture, the planet, business and the world in between.</p>
+                <a class="button button-dark" href="#issues">Find your next read <span aria-hidden="true">↗</span></a>
+                <div class="hero-note"><span class="note-line"></span> INDEPENDENT THOUGHT, ONE ISSUE AT A TIME</div>
             </div>
-        </div>
-            <!--
-            <p id="coming-soon"></p>
-                <a href="" onclick="alert('Wait for the release!')"><button class="button-50" role="button">Wait</button></a>
+            <div class="hero-art" aria-hidden="true">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <span class="art-star star-one">✳</span>
+                <span class="art-star star-two">✳</span>
+                <div class="art-caption">A WORLD OF<br>IDEAS INSIDE <span>↗</span></div>
+                <div class="art-cover art-cover-back"><img src="img/read-ecology-2024/ecology-2024_cover.jpg" alt=""></div>
+                <div class="art-cover art-cover-front"><img src="img/read-entertainment-2025/Entertainment-2025_cover.jpg" alt=""></div>
+                <div class="art-index">ONE MAGAZINE <span>01 — 04</span></div>
             </div>
-            -->
-    </div>
-    <br />
-    <!-- Footer -->
-    <div id="footer-placeholder"></div>
+        </section>
+
+        <div class="ticker" aria-label="Magazine topics">
+            <div><span>CULTURE</span><b>✳</b><span>THE PLANET</span><b>✳</b><span>BUSINESS</span><b>✳</b><span>BIG IDEAS</span><b>✳</b><span>TECHNOLOGY</span><b>✳</b><span>FRESH PERSPECTIVES</span></div>
+        </div>
+
+        <section class="collection" id="issues">
+            <div class="section-topline"><span>THE ONE MAG ARCHIVE</span><span>ISSUES 01 — 04</span></div>
+            <div class="section-heading">
+                <div><p class="eyebrow">SOMETHING FOR THE CURIOUS</p><h2>Pick a story.<br><em>Stay a while.</em></h2></div>
+                <p>Thoughtful reads for wherever you are. Pick an issue to read online, or download it to keep for later.</p>
+            </div>
+            <div class="issue-grid">
+                <article class="issue-card">
+                    <div class="cover-stage stage-peach"><span class="cover-number">01 / 04</span><img src="img/read-entertainment-2025/Entertainment-2025_cover.jpg" alt="OneMag Entertainment 2025 cover" class="cover-image zoom" data-magnify-src="img/read-entertainment-2025/Entertainment-2025_cover.jpg"><span class="cover-hint">HOVER TO EXPLORE ↗</span></div>
+                    <div class="issue-meta"><span>CULTURE &amp; CREATIVITY</span><span>2025</span></div>
+                    <h3>Entertainment</h3><p>On the art, music and culture that bring us together.</p>
+                    <div class="issue-actions"><a class="text-link" href="read/read-entertainment-2025.html">Read issue <span>↗</span></a><a class="download-link" href="downloads/onemag-entertainment-2025.pdf" download aria-label="Download Entertainment 2025 PDF">↓ <span>PDF</span></a></div>
+                </article>
+                <article class="issue-card">
+                    <div class="cover-stage stage-green"><span class="cover-number">02 / 04</span><img src="img/read-ecology-2024/ecology-2024_cover.jpg" alt="OneMag Ecology 2024 cover" class="cover-image zoom" data-magnify-src="img/read-ecology-2024/ecology-2024_cover.jpg"><span class="cover-hint">HOVER TO EXPLORE ↗</span></div>
+                    <div class="issue-meta"><span>OUR CHANGING PLANET</span><span>2024</span></div>
+                    <h3>Ecology</h3><p>A closer look at our relationship with the natural world.</p>
+                    <div class="issue-actions"><a class="text-link" href="read/read-ecology-2024.html">Read issue <span>↗</span></a><a class="download-link" href="downloads/onemag-ecology-2024.pdf" download aria-label="Download Ecology 2024 PDF">↓ <span>PDF</span></a></div>
+                </article>
+                <article class="issue-card">
+                    <div class="cover-stage stage-yellow"><span class="cover-number">03 / 04</span><img src="img/read-business-2022/business-2022_cover.jpg" alt="OneMag Business 2022 cover" class="cover-image zoom" data-magnify-src="img/read-business-2022/business-2022_cover.jpg"><span class="cover-hint">HOVER TO EXPLORE ↗</span></div>
+                    <div class="issue-meta"><span>WORK &amp; THE WORLD</span><span>2022</span></div>
+                    <h3>Business</h3><p>Ideas and perspectives on the ways we do business.</p>
+                    <div class="issue-actions"><a class="text-link" href="read/read-business-2022.html">Read issue <span>↗</span></a><a class="download-link" href="downloads/onemag-business-2022.pdf" download aria-label="Download Business 2022 PDF">↓ <span>PDF</span></a></div>
+                </article>
+                <article class="issue-card">
+                    <div class="cover-stage stage-blue"><span class="cover-number">04 / 04</span><img src="img/read-technology-2026/technology-2026_cover.jpg" alt="OneMag Technology 2026 cover" class="cover-image zoom" data-magnify-src="img/read-technology-2026/technology-2026_cover.jpg"><span class="cover-hint">HOVER TO EXPLORE ↗</span></div>
+                    <div class="issue-meta"><span>WHAT'S NEXT</span><span>2026</span></div>
+                    <h3>Technology</h3><p>A look ahead at the ideas shaping tomorrow.</p>
+                    <div class="issue-actions"><span class="coming-label"><span class="status-dot"></span> Coming soon</span></div>
+                </article>
+            </div>
+        </section>
+        <section class="about-strip">
+            <span class="strip-star" aria-hidden="true">✳</span>
+            <div><p class="eyebrow">A NOTE FROM ONE MAG</p><h2>Made to make you <em>think.</em></h2><p>Less noise, more of what matters. OneMag is a space to slow down, look closer and discover a different perspective.</p></div>
+            <a class="button button-outline" href="about.html">Our story <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="index.html">one<span>mag</span><i>.</i></a><p>Independent ideas for curious minds.</p><span>ONE MAGAZINE © 2026</span><a href="#top">BACK TO TOP ↑</a></footer>
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/jquery.magnify.min.js"></script>
+    <script>
+        if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+            $(function () { $('.zoom').magnify(); });
+        }
+    </script>
 </body>
-<script src="js/jquery-3.7.1.js"></script> 
-<script src="js/cover-image-blur.js"></script>
-<script src= "js/jquery.magnify.min.js"></script>
-<script src="js/countdown.js"></script>
-<script src="js/time.js"></script>
-<script src="js/common.js"></script>
-<script> 
-    $(document).ready(function () {
-        if(window.innerWidth > 768) {
-            $(".zoom").magnify(); 
-        } 
-    });
-</script> 
 </html>
